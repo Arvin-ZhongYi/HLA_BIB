@@ -1,0 +1,47 @@
+HETATM    1  C1  LIG A 301      -0.839  -2.697 -11.453  1.00 91.87           C  
+HETATM    2  N1  LIG A 301      -0.066  -1.764  -8.510  1.00 97.00           N  
+HETATM    3  O1  LIG A 301      -1.536  -3.102  -2.381  1.00 81.42           O  
+HETATM    4  C2  LIG A 301       0.241  -2.605 -10.433  1.00 95.89           C  
+HETATM    5  N2  LIG A 301      -1.252   0.212  -7.835  1.00 97.87           N  
+HETATM    6  O2  LIG A 301       1.432  -3.118 -10.756  1.00 93.65           O  
+HETATM    7  C3  LIG A 301      -0.283  -3.094  -9.016  1.00 92.19           C  
+HETATM    8  N3  LIG A 301      -2.781   0.276  -6.031  1.00 98.09           N  
+HETATM    9  C4  LIG A 301       0.320  -1.184  -9.776  1.00 91.62           C  
+HETATM   10  N4  LIG A 301      -1.870  -3.098  -6.353  1.00 96.67           N  
+HETATM   11  C5  LIG A 301      -1.040  -1.111  -7.685  1.00 97.66           C  
+HETATM   12  N5  LIG A 301      -3.185  -1.894  -5.042  1.00 97.11           N  
+HETATM   13  C6  LIG A 301      -2.086   0.881  -6.993  1.00 97.73           C  
+HETATM   14  N6  LIG A 301      -2.227   2.233  -7.136  1.00 97.98           N  
+HETATM   15  C7  LIG A 301      -2.645  -1.053  -5.909  1.00 97.45           C  
+HETATM   16  C8  LIG A 301      -1.775  -1.804  -6.705  1.00 97.61           C  
+HETATM   17  C9  LIG A 301      -2.703  -3.146  -5.336  1.00 95.77           C  
+HETATM   18  C10 LIG A 301      -4.072  -1.430  -3.963  1.00 95.65           C  
+HETATM   19  C11 LIG A 301      -3.161  -0.816  -2.856  1.00 90.84           C  
+HETATM   20  C12 LIG A 301      -3.337  -1.649  -1.689  1.00 89.61           C  
+HETATM   21  C13 LIG A 301      -4.322  -2.715  -1.971  1.00 86.47           C  
+HETATM   22  C14 LIG A 301      -4.858  -2.513  -3.317  1.00 89.25           C  
+HETATM   23  C15 LIG A 301      -1.970  -2.265  -1.322  1.00 79.60           C  
+CONECT    1    4
+CONECT    2    7    9   11
+CONECT    3   23
+CONECT    4    1    6    7    9
+CONECT    5   11   13
+CONECT    6    4
+CONECT    7    2    4
+CONECT    8   13   15
+CONECT    9    2    4
+CONECT   10   16   17
+CONECT   11    2    5   16
+CONECT   12   15   17   18
+CONECT   13    5    8   14
+CONECT   14   13
+CONECT   15    8   12   16
+CONECT   16   10   11   15
+CONECT   17   10   12
+CONECT   18   12   19   22
+CONECT   19   18   20
+CONECT   20   19   21   23
+CONECT   21   20   22
+CONECT   22   18   21
+CONECT   23    3   20
+END

@@ -1,0 +1,17 @@
+Test_drug,SMILES
+Analogue A ,CC(CC1)N1c1c2nc[n]([C@H]3C=C[C@@H](CO)C3)c2nc(N)n1
+Analogue B ,CC(C1)(CN1c1c2nc[n]([C@H]3C=C[C@@H](CO)C3)c2nc(N)n1)O
+Analogue C ,CC(C)(CC1)N1c1c2nc[n]([C@H]3C=C[C@@H](CO)C3)c2nc(N)n1
+Analogue D ,Nc1nc(N2CCC2)c2nc[n]([C@H]3C=C[C@@H](CO)C3)c2n1
+Analogue E ,CC(C)OC(C1)CN1c1c2nc[n]([C@H]3C=C[C@@H](CO)C3)c2nc(N)n1
+Analogue F ,CC(C)(C1)CN1c1c2nc[n]([C@H]3C=C[C@@H](CO)C3)c2nc(N)n1
+Analogue G ,Nc1nc(N(C2)CC2C#N)c2nc[n]([C@H]3C=C[C@@H](CO)C3)c2n1
+Analogue H ,Nc1nc(N(C2)CC2F)c2nc[n]([C@H]3C=C[C@@H](CO)C3)c2n1
+Analogue I ,CC(C)(C(C1)CN1c1c2nc[n]([C@H]3C=C[C@@H](CO)C3)c2nc(N)n1)O
+Analogue J ,COC(C1)CN1c1c2nc[n]([C@H]3C=C[C@@H](CO)C3)c2nc(N)n1
+Analogue L ,CC(C1)(CN1c1c2nc[n]([C@H]3C=C[C@@H](CO)C3)c2nc(N)n1)C#N
+Analogue M ,CC(C1)(CN1c1c2nc[n]([C@H]3C=C[C@@H](CO)C3)c2nc(N)n1)C(F)(F)F
+Analogue N ,CC(C1)(CN1c1c2nc[n]([C@H]3C=C[C@@H](CO)C3)c2nc(N)n1)OC
+Analogue O ,CC(C)CNc1c2nc[n]([C@H]3C=C[C@@H](CO)C3)c2nc(N)n1
+Analogue P ,CC[C@H](C)Nc1c2nc[n]([C@H]3C=C[C@@H](CO)C3)c2nc(N)n1
+Pazopanib,CC1=C(C=C(C=C1)NC2=NC=CC(=N2)N(C)C3=CC4=NN(C(=C4C=C3)C)C)S(=O)(=O)N

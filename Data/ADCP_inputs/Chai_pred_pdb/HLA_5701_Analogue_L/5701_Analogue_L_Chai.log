@@ -1,0 +1,40 @@
+loading receptor: best_H.pdbqt
+set box using receptor
+    Box center:    -0.364     0.229     0.706
+    Box length:    51.750    45.000    65.250
+    Box size  :       138       120       174
+    padding   :     4.000
+    spacing   :     0.375
+
+identifying pockets using AutoSite ....
+    found 12 pocket(s)
+
+    pocket|  energy | # of |Rad. of | energy |   bns    | score  
+    number|         |points|gyration|per vol.|buriedness|v*b^2/rg
+    ------+---------+------+--------+--------+----------+---------
+        1   -128.40   320    4.35     -0.40      0.82      49.87
+        2   -239.95   575    7.97     -0.42      0.82      48.18
+        3   -120.06   356    4.79     -0.34      0.75      41.76
+        4   -180.60   521    7.91     -0.35      0.78      40.23
+        5   -109.14   346    5.01     -0.32      0.76      39.44
+        6   -100.17   285    5.12     -0.35      0.79      34.48
+        7    -80.76   266    4.39     -0.30      0.75      34.24
+        8   -148.53   433    7.12     -0.34      0.75      33.85
+        9    -95.31   247    4.75     -0.39      0.81      33.81
+       10    -59.17   119    3.32     -0.50      0.86      26.62
+       11    -49.94   136    3.22     -0.37      0.78      25.70
+       12    -48.40   135    3.56     -0.36      0.80      24.46
+    using best score cluster with 320 points
+done. got 72 fill Points, in 19.99 (sec)
+
+setting map types using: all to ['HS', 'Mg', 'HD', 'NA', 'Fe', 'Br', 'NS', 'A', 'C', 'Mn', 'G', 'F', 'I', 'H', 'J', 'N', 'Q', 'P', 'S', 'GA', 'Z', 'Zn', 'Cl', 'Ca', 'OA', 'SA', 'OS']
+
+computing maps for center=(-0.364 0.229 0.706) size=(51.750 45.000 65.250) dims=(138 120 174) ...
+    72 points inside the box
+
+    maps computed in 11.90 (sec)
+Adding gradient to maps ...
+done adding gradient to maps 145.40 (sec)
+making target file 5701_Analogue_L_Chai.trg ...done.
+    done. 178.82 (sec)
+

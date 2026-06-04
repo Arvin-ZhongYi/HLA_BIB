@@ -1,0 +1,53 @@
+HETATM    1  C1  LIG A 301      -3.123  -0.895  -2.738  1.00 89.53           C  
+HETATM    2  N1  LIG A 301      -3.117  -1.990  -4.962  1.00 97.05           N  
+HETATM    3  O1  LIG A 301      -0.753  -3.032 -11.395  1.00 92.18           O  
+HETATM    4  C2  LIG A 301      -3.130  -1.722  -1.521  1.00 89.14           C  
+HETATM    5  N2  LIG A 301      -1.921  -3.108  -6.440  1.00 96.89           N  
+HETATM    6  O2  LIG A 301      -1.624  -3.620  -2.038  1.00 82.58           O  
+HETATM    7  C3  LIG A 301      -4.223  -2.752  -1.658  1.00 86.67           C  
+HETATM    8  N3  LIG A 301      -2.720   0.265  -5.925  1.00 98.18           N  
+HETATM    9  C4  LIG A 301      -4.616  -2.814  -3.071  1.00 89.21           C  
+HETATM   10  N4  LIG A 301      -1.321   0.304  -7.831  1.00 98.05           N  
+HETATM   11  C5  LIG A 301      -4.000  -1.632  -3.808  1.00 95.43           C  
+HETATM   12  N5  LIG A 301      -0.419  -1.676  -8.736  1.00 97.68           N  
+HETATM   13  C6  LIG A 301      -2.703  -3.204  -5.353  1.00 96.02           C  
+HETATM   14  N6  LIG A 301      -2.164   2.304  -7.026  1.00 98.20           N  
+HETATM   15  C7  LIG A 301      -1.832  -1.798  -6.743  1.00 98.05           C  
+HETATM   16  C8  LIG A 301      -2.619  -1.090  -5.834  1.00 97.75           C  
+HETATM   17  C9  LIG A 301      -2.067   0.921  -6.910  1.00 97.80           C  
+HETATM   18  C10 LIG A 301      -1.171  -1.061  -7.784  1.00 97.99           C  
+HETATM   19  C11 LIG A 301       0.010  -1.114 -10.026  1.00 94.31           C  
+HETATM   20  C12 LIG A 301       0.260  -2.520 -10.583  1.00 97.14           C  
+HETATM   21  C13 LIG A 301      -0.006  -2.965  -9.126  1.00 94.51           C  
+HETATM   22  C14 LIG A 301       1.626  -2.808 -11.135  1.00 95.55           C  
+HETATM   23  C15 LIG A 301      -1.718  -2.360  -1.349  1.00 80.92           C  
+HETATM   24  F1  LIG A 301       2.004  -4.040 -10.856  1.00 79.90           F  
+HETATM   25  F2  LIG A 301       2.544  -1.986 -10.639  1.00 80.31           F  
+HETATM   26  F3  LIG A 301       1.666  -2.648 -12.459  1.00 81.06           F  
+CONECT    1    4   11
+CONECT    2   11   13   16
+CONECT    3   20
+CONECT    4    1    7   23
+CONECT    5   13   15
+CONECT    6   23
+CONECT    7    4    9
+CONECT    8   16   17
+CONECT    9    7   11
+CONECT   10   17   18
+CONECT   11    1    2    9
+CONECT   12   18   19   21
+CONECT   13    2    5
+CONECT   14   17
+CONECT   15    5   16   18
+CONECT   16    2    8   15
+CONECT   17    8   10   14
+CONECT   18   10   12   15
+CONECT   19   12   20
+CONECT   20    3   19   21   22
+CONECT   21   12   20
+CONECT   22   20   24   25   26
+CONECT   23    4    6
+CONECT   24   22
+CONECT   25   22
+CONECT   26   22
+END

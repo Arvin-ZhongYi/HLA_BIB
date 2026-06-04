@@ -1,0 +1,39 @@
+loading receptor: 5701_Abacavir_Chai_H.pdbqt
+set box using receptor
+    Box center:     0.807     0.072     0.790
+    Box length:    54.000    45.750    66.000
+    Box size  :       144       122       176
+    padding   :     4.000
+    spacing   :     0.375
+
+identifying pockets using AutoSite ....
+    found 11 pocket(s)
+
+    pocket|  energy | # of |Rad. of | energy |   bns    | score  
+    number|         |points|gyration|per vol.|buriedness|v*b^2/rg
+    ------+---------+------+--------+--------+----------+---------
+        1   -222.51   562    6.68     -0.40      0.80      54.18
+        2   -129.11   366    4.93     -0.35      0.78      45.24
+        3   -153.65   419    5.75     -0.37      0.78      44.26
+        4   -106.26   328    4.99     -0.32      0.77      38.82
+        5   -101.57   205    4.39     -0.50      0.86      34.84
+        6    -70.84   185    3.70     -0.38      0.82      33.97
+        7    -78.41   214    3.96     -0.37      0.78      33.07
+        8    -67.76   196    3.58     -0.35      0.77      32.56
+        9    -98.22   273    5.10     -0.36      0.78      32.51
+       10    -76.34   201    4.16     -0.38      0.81      31.33
+       11   -122.13   308    7.21     -0.40      0.81      27.87
+    using best score cluster with 562 points
+done. got 73 fill Points, in 19.10 (sec)
+
+setting map types using: all to ['HS', 'Mg', 'HD', 'NA', 'Fe', 'Br', 'NS', 'A', 'C', 'Mn', 'G', 'F', 'I', 'H', 'J', 'N', 'Q', 'P', 'S', 'GA', 'Z', 'Zn', 'Cl', 'Ca', 'OA', 'SA', 'OS']
+
+computing maps for center=(0.807 0.072 0.790) size=(54.000 45.750 66.000) dims=(144 122 176) ...
+    73 points inside the box
+
+    maps computed in 12.42 (sec)
+Adding gradient to maps ...
+done adding gradient to maps 155.64 (sec)
+making target file 5701_Abacavir_Chai.trg ...done.
+    done. 190.71 (sec)
+

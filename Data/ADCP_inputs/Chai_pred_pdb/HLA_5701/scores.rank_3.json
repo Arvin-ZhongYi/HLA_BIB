@@ -1,0 +1,9 @@
+{
+  "aggregate_score": 0.18416889011859894,
+  "ptm": 0.9208444356918335,
+  "iptm": 0.0,
+  "per_chain_ptm": 0.9208444356918335,
+  "per_chain_pair_iptm": 0.9208444356918335,
+  "has_inter_chain_clashes": false,
+  "chain_chain_clashes": 0
+}

@@ -1,0 +1,51 @@
+REMARK  Name = ./HLA_5701_Analogue P /drug.pdb
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_4
+REMARK    2  A    between atoms: N1_2  and  C3_6
+REMARK    3  A    between atoms: O1_3  and  C15_22
+REMARK    4  A    between atoms: C2_4  and  C3_6
+REMARK    5  A    between atoms: C3_6  and  C4_8
+REMARK    6  A    between atoms: N5_11  and  C10_17
+REMARK    7  A    between atoms: C12_19  and  C15_22
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  N1  LIG A 301      -0.528  -2.329  -8.457  0.00  0.00    +0.000 N 
+ATOM      2  N2  LIG A 301      -2.745   0.030  -5.895  0.00  0.00    +0.000 NA
+ATOM      3  N3  LIG A 301      -1.300  -0.173  -7.750  0.00  0.00    +0.000 NA
+ATOM      4  N4  LIG A 301      -2.027   1.925  -7.015  0.00  0.00    +0.000 N 
+ATOM      5  C5  LIG A 301      -1.226  -1.529  -7.614  0.00  0.00    +0.000 A 
+ATOM      6  N5  LIG A 301      -3.309  -2.094  -4.907  0.00  0.00    +0.000 N 
+ATOM      7  C6  LIG A 301      -1.979  -2.108  -6.595  0.00  0.00    +0.000 A 
+ATOM      8  N6  LIG A 301      -2.138  -3.421  -6.235  0.00  0.00    +0.000 NA
+ATOM      9  C7  LIG A 301      -2.716  -1.298  -5.801  0.00  0.00    +0.000 A 
+ATOM     10  C8  LIG A 301      -2.028   0.559  -6.883  0.00  0.00    +0.000 A 
+ATOM     11  C9  LIG A 301      -2.937  -3.393  -5.192  0.00  0.00    +0.000 A 
+ATOM     12  H   LIG A 301      -0.460  -3.295  -8.281  0.00  0.00    +0.000 HD
+ATOM     13  H   LIG A 301      -2.551   2.480  -6.393  0.00  0.00    +0.000 HD
+ATOM     14  H   LIG A 301      -1.502   2.350  -7.731  0.00  0.00    +0.000 HD
+ENDROOT
+BRANCH   6  15
+ATOM     15  C10 LIG A 301      -4.164  -1.628  -3.820  0.00  0.00    +0.000 C 
+ATOM     16  C11 LIG A 301      -3.189  -1.158  -2.702  0.00  0.00    +0.000 C 
+ATOM     17  C12 LIG A 301      -3.527  -1.962  -1.491  0.00  0.00    +0.000 C 
+ATOM     18  C13 LIG A 301      -4.362  -3.143  -1.948  0.00  0.00    +0.000 C 
+ATOM     19  C14 LIG A 301      -5.068  -2.687  -3.224  0.00  0.00    +0.000 C 
+BRANCH  17  20
+ATOM     20  C15 LIG A 301      -2.239  -2.514  -0.887  0.00  0.00    +0.000 C 
+BRANCH  20  21
+ATOM     21  O1  LIG A 301      -1.606  -3.338  -1.846  0.00  0.00    +0.000 OA
+ATOM     22  H   LIG A 301      -0.785  -3.695  -1.474  0.00  0.00    +0.000 HD
+ENDBRANCH  20  21
+ENDBRANCH  17  20
+ENDBRANCH   6  15
+BRANCH   1  23
+ATOM     23  C3  LIG A 301       0.128  -1.742  -9.640  0.00  0.00    +0.000 C 
+ATOM     24  C4  LIG A 301       0.178  -2.825 -10.670  0.00  0.00    +0.000 C 
+BRANCH  23  26
+ATOM     25  C1  LIG A 301       2.311  -0.769 -10.427  0.00  0.00    +0.000 C 
+ATOM     26  C2  LIG A 301       1.537  -1.292  -9.269  0.00  0.00    +0.000 C 
+ENDBRANCH  23  26
+ENDBRANCH   1  23
+TORSDOF 5
