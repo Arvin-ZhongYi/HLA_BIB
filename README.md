@@ -1,6 +1,10 @@
 # HLA_BIB
 Offical repository of the paper: _Prediction of drug hypersensitivity by comprehensive modeling of HLA-peptidomes_
-
+Please cite: Yi Zhong, Volker M Lauschke, Yi Wang, Yitian Zhou, Prediction of drug hypersensitivity by comprehensive modeling of HLA-peptidomes, Briefings in Bioinformatics, Volume 27, Issue 4, July 2026, bbag350, https://doi.org/10.1093/bib/bbag350
+        
+        
+        
+        
 ## 1. Enviroment setup
 - TFold(https://github.com/v-mikhaylov/tfold-release)
 - ProDy(Version 2.4.0, https://github.com/prody/ProDy)
